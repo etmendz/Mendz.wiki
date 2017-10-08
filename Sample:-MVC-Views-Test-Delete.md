@@ -1,3 +1,4 @@
+Create a file named Delete.cshtml and enter the following:
 ```
 @model TestModels.Test
 
