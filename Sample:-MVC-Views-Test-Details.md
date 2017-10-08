@@ -1,3 +1,4 @@
+Create a file named Details.cshtml and enter the following:
 ```
 @model TestModels.Test
 
