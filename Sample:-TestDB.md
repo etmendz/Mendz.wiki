@@ -1,4 +1,4 @@
-1. Setup SQL Server Express and start the LocalDB instance.
+1. Setup SQL Server Express and start the LocalDB instance ([reference](https://docs.microsoft.com/en-us/sql/database-engine/configure-windows/sql-server-2016-express-localdb)).
 2. Use Visual Studio's Server Explorer to create a new LocalDB database named "TestDB".
 3. Use Visual Studio's SQL Server Object Explorer to run the following DDL:
 ```SQL
