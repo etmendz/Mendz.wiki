@@ -1,4 +1,4 @@
-1. In Visual Studio, create a class library project called TestModels.
+1. In Visual Studio, create a .Net Core class library project called TestModels.
 2. Add a class file named Test.cs, and enter the following:
 ```C#
 using System;
