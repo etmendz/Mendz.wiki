@@ -1,3 +1,4 @@
+Create a file named Index.cshtml and enter the following:
 ```
 @model IEnumerable<TestModels.Test>
 
