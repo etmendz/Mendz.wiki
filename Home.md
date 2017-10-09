@@ -1,1 +1,1 @@
-Welcome to the Mendz wiki!
+# Welcome to the Mendz wiki!
