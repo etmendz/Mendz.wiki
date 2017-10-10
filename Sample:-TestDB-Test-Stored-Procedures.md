@@ -64,12 +64,13 @@ GO
 SET QUOTED_IDENTIFIER ON
 GO
 
-CREATE PROCEDURE [dbo].[TestCreate]
+CREATE PROCEDURE [dbo].[TestUpdate]
 	@code AS NVARCHAR(10),
 	@name AS NVARCHAR(50),
 	@description AS NVARCHAR(100),
 	@modifiedBy AS NVARCHAR(10),
-	@modifiedDate AS DATETIME
+	@modifiedDate AS DATETIME,
+	@testID AS INT
 AS
 	UPDATE Test 
 		SET Code = @code, 
