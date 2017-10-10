@@ -29,7 +29,7 @@ AS
 		@createdBy, 
 		@createdDate
         );
-	SELECT CAST(SCOPE_IDENTITY() AS INT;
+	SELECT CAST(SCOPE_IDENTITY() AS INT);
 RETURN 0
 GO
 ```
