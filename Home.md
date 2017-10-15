@@ -8,4 +8,4 @@ Project | Product
 [Mendz.Data.SqlServer](https://github.com/etmendz/Mendz.Data.SqlServer) | [Mendz.Data.SqlServer package](https://www.nuget.org/packages/Mendz.Data.SqlServer/)
 [Mendz.Data.MongoDB](https://github.com/etmendz/Mendz.Data.MongoDB) | [Mendz.Data.MongoDB package](https://www.nuget.org/packages/Mendz.Data.MongoDB/)
 ## Note
-The samples in this wiki are shared/used with the samples in Mendz projects' wikis.
+The samples in this wiki may be shared/used with the samples in Mendz projects' wikis.
