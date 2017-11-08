@@ -8,5 +8,8 @@ Project | Product
 [Mendz.Data.SqlServer](https://github.com/etmendz/Mendz.Data.SqlServer) | [Mendz.Data.SqlServer package](https://www.nuget.org/packages/Mendz.Data.SqlServer/)
 [Mendz.Data.MongoDB](https://github.com/etmendz/Mendz.Data.MongoDB) | [Mendz.Data.MongoDB package](https://www.nuget.org/packages/Mendz.Data.MongoDB/)
 [Mendz.ETL](https://github.com/etmendz/Mendz.ETL) | [Mendz.ETL package](https://www.nuget.org/packages/Mendz.ETL/)
+[Mendz.Matrix](https://github.com/etmendz/Mendz.Matrix) | [Mendz.Matrix package](https://www.nuget.org/packages/Mendz.Matrix/)
+[Mendz.Graph](https://github.com/etmendz/Mendz.Graph) | [Mendz.Graph package](https://www.nuget.org/packages/Mendz.Graph/)
+[Mendz.Graph.Representation](https://github.com/etmendz/Mendz.Graph.Representation) | [Mendz.Graph.Representation package](https://www.nuget.org/packages/Mendz.Graph.Representation/)
 ## Note
 The samples in this wiki may be shared/used with the samples in Mendz projects' wikis.
