@@ -12,4 +12,4 @@ Project | Product
 [Mendz.Graph](https://github.com/etmendz/Mendz.Graph) | [Mendz.Graph package](https://www.nuget.org/packages/Mendz.Graph/)
 [Mendz.Graph.Representation](https://github.com/etmendz/Mendz.Graph.Representation) | [Mendz.Graph.Representation package](https://www.nuget.org/packages/Mendz.Graph.Representation/)
 ## Note
-The samples in this wiki may be shared/used with the samples in Mendz projects' wikis.
+The samples in this wiki may be shared by or used with the samples in Mendz projects' wikis.
